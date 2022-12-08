@@ -1,4 +1,4 @@
-# my Setup
+# Setup
 I´m writing all informations that are transmitted over MQTT into a influxDB Database.  
 In my case I'm using node red to receive the MQTT messages and to write it into the influxDB. Everything runs in Docker on my Synology NAS.  
 But there are a lot of other possibilities - use the one that fits you best.
