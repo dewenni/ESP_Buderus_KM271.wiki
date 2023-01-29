@@ -1,6 +1,6 @@
 # Welcome to the ESP_Buderus_KM271 wiki!
 
-![Buderus_s](https://user-images.githubusercontent.com/46074831/209479478-c89a3a4e-e987-468a-82b2-b60f09ca56c3.png)
+![Buderus_s2](https://user-images.githubusercontent.com/46074831/215314329-1440a687-2e59-43d2-beec-dd33f0e1bc4b.png)
 
 I will ad additional informations step by step.  
 
